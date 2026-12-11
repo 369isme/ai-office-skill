@@ -1,8 +1,12 @@
 # Credits
 
-## Original source
+## Inspiration on record
 
 - **virtual-office-muse** — bungrahman/virtual-office-muse
 - Source: https://github.com/bungrahman/virtual-office-muse
 
-This folder (`ai-office-skill`) is a clean rewrite in original words, renamed and developed for Muse work. It does not reproduce the original skill text or assets. Credit for the original idea belongs to its source above. The original repository's own license continues to apply to the original work.
+The `ai-office-skill` folder is an original-wording rewrite, renamed and
+developed for Muse agent-team work. It reproduces neither the original
+skill text nor any office data from it. Credit for the original idea stays
+with the source above, and the original repository's own license continues
+to govern the original work.

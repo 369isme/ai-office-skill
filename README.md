@@ -1,22 +1,44 @@
-# AI Office Skill
+# The 3D AI Office: Named Employees, Approval-First Output
 
-Create a Muse-native virtual office where named AI employees with roles, personas, and SOPs produce content through an approval chain, visualized in a simple 3D space.
+A Muse skill for running a small virtual office of named AI employees, each
+with one job, a persona, and a written SOP, visualized in a simple 3D room
+that mirrors real task state instead of faking activity.
 
-## When to use
+Content moves through plan, research, script, visual, caption, QA, and
+scheduling, and nothing publishes without the user's sign-off.
 
-- User wants a team of AI employees with visible roles
-- Content production needs research, script, design, and scheduling steps
-- User wants an office-style dashboard for agent work
-- A small creator team wants repeatable daily output
+## Who should hire this office
 
-## How to use
+- Creators whose content pipeline repeats daily and needs named owners.
+- Anyone juggling several AI accounts who wants work divided by strength,
+  with a named fallback when one account runs out of quota.
+- Teams that want a glanceable board of waiting, blocked, and done work.
+- AkunHub-style Group Room setups where Muse and other AIs take named seats.
 
-Copy `SKILL.md` into a Muse chat, or install this folder as a skill in Muse, Claude, ChatGPT, Gemini, or Cursor. Follow the workflow steps in order and ask for approval at key points before publishing, sending, paying, deleting, or installing anything.
+## Opening the office
 
-## Original development
+1. Install this folder as a skill, or paste `SKILL.md` into a Muse chat.
+2. Set niche, platforms, brand voice, and headcount before naming anyone.
+3. Approve each employee card: job, SOP, limits, and who they report to.
+4. Send the first small brief and watch one full pass through the line.
+5. Widen the roster only when a queue is visibly waiting on a missing role.
 
-This is a clean rewrite in original words, developed for Muse work (video, AkunHub app, social content, and agent work). It is not a 100 percent copy of the original skill. See `CREDITS.md` for the original source.
+Example prompt: "Staff a five-person office for daily vertical clips:
+director, researcher, scriptwriter, designer, scheduler. Plan approval
+before production, publish approval on the finished clip."
 
-## License
+## Honesty rules for the floor
+
+The 3D room shows true state, blocked cards name their blocker, metrics are
+never invented to fill a template, and no data or accounts are inherited
+from any reference office.
+
+## Lineage of this skill
+
+Written fresh in original wording for Muse agent-team work, including the
+auto-clip pipeline and Group Room planning. `CREDITS.md` names the source
+that inspired it; that attribution stays as recorded there.
+
+## Licence terms (MIT)
 
 MIT — see `LICENSE`.
